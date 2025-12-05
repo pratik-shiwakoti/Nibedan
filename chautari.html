@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chautari - BhetGhat</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="chautari.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-LGoAUsZTIMM0yijj4S3q5DBPjkjL7C.png" alt="BhetGhat Logo" class="logo" id="logo">
+            </div>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span data-en="Home" data-np="गृह">Home</span>
+                </a>
+                <a href="events.html" class="nav-link">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span data-en="Events" data-np="कार्यक्रम">Events</span>
+                </a>
+                <a href="creative.html" class="nav-link">
+                    <i class="fas fa-palette"></i>
+                    <span data-en="Creative Corner" data-np="रचनात्मक कुना">Creative Corner</span>
+                </a>
+                <a href="community.html" class="nav-link">
+                    <i class="fas fa-users"></i>
+                    <span data-en="Community Hub" data-np="समुदायिक केन्द्र">Community Hub</span>
+                </a>
+                <!-- Added Chautari navigation link -->
+                <a href="chautari.html" class="nav-link active">
+                    <i class="fas fa-sitemap"></i>
+                    <span data-en="Chautari" data-np="चौतारी">Chautari</span>
+                </a>
+                <a href="profile.html" class="nav-link">
+                    <i class="fas fa-user"></i>
+                    <span data-en="Profile" data-np="प्रोफाइल">Profile</span>
+                </a>
+                <a href="about.html" class="nav-link">
+                    <i class="fas fa-info-circle"></i>
+                    <span data-en="About" data-np="बारेमा">About</span>
+                </a>
+                <a href="contact.html" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span data-en="Contact" data-np="सम्पर्क">Contact</span>
+                </a>
+                <a href="faq.html" class="nav-link">
+                    <i class="fas fa-question-circle"></i>
+                    <span data-en="FAQ" data-np="प्रश्न">FAQ</span>
+                </a>
+            </nav>
+
+            <div class="nav-controls">
+                <button class="control-btn" id="lang-toggle" title="Language Toggle">
+                    <span id="lang-text">EN</span>
+                </button>
+                <button class="control-btn" id="theme-toggle" title="Dark/Light Mode">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Chautari Hero Section -->
+    <section class="chautari-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-en="Join Your Digital Chautari" data-np="आफ्नो डिजिटल चौतारीमा सामेल हुनुहोस्">Join Your Digital Chautari</h1>
+                <p data-en="Create or join intimate community groups where meaningful conversations happen. Connect with like-minded people in small, focused groups of up to 50 members." data-np="अर्थपूर्ण कुराकानी हुने घनिष्ठ सामुदायिक समूहहरू सिर्जना गर्नुहोस् वा सामेल हुनुहोस्। ५० सदस्यहरू सम्मका साना, केन्द्रित समूहहरूमा समान विचारधारा भएका मानिसहरूसँग जोडिनुहोस्।">
+                    Create or join intimate community groups where meaningful conversations happen. Connect with like-minded people in small, focused groups of up to 50 members.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" id="create-chautari-btn">
+                        <i class="fas fa-plus"></i>
+                        <span data-en="Create Chautari" data-np="चौतारी सिर्जना गर्नुहोस्">Create Chautari</span>
+                    </button>
+                    <button class="btn btn-secondary" id="browse-chautari-btn">
+                        <i class="fas fa-search"></i>
+                        <span data-en="Browse Groups" data-np="समूहहरू ब्राउज गर्नुहोस्">Browse Groups</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chautari Navigation Tabs -->
+    <section class="chautari-tabs">
+        <div class="container">
+            <div class="tab-navigation">
+                <button class="tab-btn active" data-tab="browse">
+                    <i class="fas fa-compass"></i>
+                    <span data-en="Browse Chautari" data-np="चौतारी ब्राउज गर्नुहोस्">Browse Chautari</span>
+                </button>
+                <button class="tab-btn" data-tab="my-chautari">
+                    <i class="fas fa-users"></i>
+                    <span data-en="My Chautari" data-np="मेरो चौतारी">My Chautari</span>
+                </button>
+                <button class="tab-btn" data-tab="invitations">
+                    <i class="fas fa-envelope-open"></i>
+                    <span data-en="Invitations" data-np="निमन्त्रणाहरू">Invitations</span>
+                    <span class="notification-badge" id="invitation-count">3</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Browse Chautari Tab -->
+    <section class="tab-content active" id="browse-tab">
+        <div class="container">
+            <div class="browse-header">
+                <div class="search-filters">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="chautari-search" placeholder="Search chautari..." data-en-placeholder="Search chautari..." data-np-placeholder="चौतारी खोज्नुहोस्...">
+                    </div>
+                    <select id="category-filter">
+                        <option value="all" data-en="All Categories" data-np="सबै श्रेणी">All Categories</option>
+                        <option value="technology" data-en="Technology" data-np="प्रविधि">Technology</option>
+                        <option value="arts" data-en="Arts & Culture" data-np="कला र संस्कृति">Arts & Culture</option>
+                        <option value="business" data-en="Business" data-np="व्यापार">Business</option>
+                        <option value="education" data-en="Education" data-np="शिक्षा">Education</option>
+                        <option value="health" data-en="Health & Wellness" data-np="स्वास्थ्य र कल्याण">Health & Wellness</option>
+                        <option value="hobbies" data-en="Hobbies" data-np="शौक">Hobbies</option>
+                        <option value="local" data-en="Local Community" data-np="स्थानीय समुदाय">Local Community</option>
+                    </select>
+                    <select id="privacy-filter">
+                        <option value="all" data-en="All Types" data-np="सबै प्रकार">All Types</option>
+                        <option value="public" data-en="Public" data-np="सार्वजनिक">Public</option>
+                        <option value="private" data-en="Private" data-np="निजी">Private</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="chautari-grid" id="chautari-grid">
+                <!-- Chautari cards will be dynamically loaded here -->
+            </div>
+
+            <div class="load-more-container">
+                <button class="btn btn-secondary" id="load-more-chautari">
+                    <span data-en="Load More Chautari" data-np="थप चौतारी लोड गर्नुहोस्">Load More Chautari</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Chautari Tab -->
+    <section class="tab-content" id="my-chautari-tab">
+        <div class="container">
+            <div class="my-chautari-header">
+                <h2 data-en="My Chautari Groups" data-np="मेरा चौतारी समूहहरू">My Chautari Groups</h2>
+                <div class="chautari-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="owned-count">2</span>
+                        <span class="stat-label" data-en="Created" data-np="सिर्जना गरिएको">Created</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="joined-count">5</span>
+                        <span class="stat-label" data-en="Joined" data-np="सामेल भएको">Joined</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="my-chautari-list" id="my-chautari-list">
+                <!-- User's chautari will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Invitations Tab -->
+    <section class="tab-content" id="invitations-tab">
+        <div class="container">
+            <div class="invitations-header">
+                <h2 data-en="Chautari Invitations" data-np="चौतारी निमन्त्रणाहरू">Chautari Invitations</h2>
+            </div>
+
+            <div class="invitations-list" id="invitations-list">
+                <!-- Invitations will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Chautari Modal -->
+    <div class="modal-overlay" id="create-chautari-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 data-en="Create New Chautari" data-np="नयाँ चौतारी सिर्जना गर्नुहोस्">Create New Chautari</h2>
+                <button class="modal-close" id="close-create-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <form class="chautari-form" id="chautari-form">
+                <div class="form-group">
+                    <label for="chautari-name" data-en="Chautari Name*" data-np="चौतारी नाम*">Chautari Name*</label>
+                    <input type="text" id="chautari-name" required placeholder="Enter a unique name for your chautari">
+                    <small data-en="Choose a memorable name that reflects your group's purpose" data-np="आफ्नो समूहको उद्देश्य झल्काउने यादगार नाम छान्नुहोस्">Choose a memorable name that reflects your group's purpose</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="chautari-description" data-en="Description*" data-np="विवरण*">Description*</label>
+                    <textarea id="chautari-description" rows="4" required placeholder="Describe what your chautari is about..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="chautari-category" data-en="Category*" data-np="श्रेणी*">Category*</label>
+                    <select id="chautari-category" required>
+                        <option value="" data-en="Select Category" data-np="श्रेणी छान्नुहोस्">Select Category</option>
+                        <option value="technology" data-en="Technology" data-np="प्रविधि">Technology</option>
+                        <option value="arts" data-en="Arts & Culture" data-np="कला र संस्कृति">Arts & Culture</option>
+                        <option value="business" data-en="Business" data-np="व्यापार">Business</option>
+                        <option value="education" data-en="Education" data-np="शिक्षा">Education</option>
+                        <option value="health" data-en="Health & Wellness" data-np="स्वास्थ्य र कल्याण">Health & Wellness</option>
+                        <option value="hobbies" data-en="Hobbies" data-np="शौक">Hobbies</option>
+                        <option value="local" data-en="Local Community" data-np="स्थानीय समुदाय">Local Community</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="chautari-privacy" data-en="Privacy Setting*" data-np="गोपनीयता सेटिङ*">Privacy Setting*</label>
+                    <select id="chautari-privacy" required>
+                        <option value="public" data-en="Public - Anyone can join" data-np="सार्वजनिक - जो कोहीले सामेल हुन सक्छ">Public - Anyone can join</option>
+                        <option value="private" data-en="Private - Invitation only" data-np="निजी - निमन्त्रणा मात्र">Private - Invitation only</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="chautari-image" data-en="Chautari Image (Optional)" data-np="चौतारी छवि (वैकल्पिक)">Chautari Image (Optional)</label>
+                    <div class="image-upload-area">
+                        <input type="file" id="chautari-image" accept="image/*">
+                        <div class="upload-placeholder">
+                            <i class="fas fa-image"></i>
+                            <p data-en="Click to add a cover image" data-np="कभर छवि थप्न क्लिक गर्नुहोस्">Click to add a cover image</p>
+                        </div>
+                        <div class="image-preview" id="chautari-image-preview"></div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label data-en="Group Guidelines (Optional)" data-np="समूह दिशानिर्देश (वैकल्पिक)">Group Guidelines (Optional)</label>
+                    <textarea id="chautari-guidelines" rows="3" placeholder="Set some basic rules or guidelines for your chautari..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-create">
+                        <span data-en="Cancel" data-np="रद्द गर्नुहोस्">Cancel</span>
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        <span data-en="Create Chautari" data-np="चौतारी सिर्जना गर्नुहोस्">Create Chautari</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Chautari Details Modal -->
+    <div class="modal-overlay" id="chautari-details-modal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h2 id="modal-chautari-title">Chautari Name</h2>
+                <button class="modal-close" id="close-details-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chautari-details-content" id="chautari-details-content">
+                <!-- Chautari details will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Manage Chautari Modal -->
+    <div class="modal-overlay" id="manage-chautari-modal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h2 id="manage-chautari-title">Manage Chautari</h2>
+                <button class="modal-close" id="close-manage-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="manage-chautari-content" id="manage-chautari-content">
+                <!-- Management interface will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-LGoAUsZTIMM0yijj4S3q5DBPjkjL7C.png" alt="BhetGhat Logo" class="footer-logo" id="footer-logo">
+                        <p data-en="Your Digital Chautari - Connecting communities through culture, creativity, and conversation." data-np="तपाईंको डिजिटल चौतारी - संस्कृति, रचनात्मकता, र कुराकानी मार्फत समुदायहरू जोड्दै।">
+                            Your Digital Chautari - Connecting communities through culture, creativity, and conversation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-np="द्रुत लिङ्कहरू">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-en="About Us" data-np="हाम्रो बारेमा">About Us</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-np="सम्पर्क">Contact</a></li>
+                        <li><a href="faq.html" data-en="FAQ" data-np="प्रश्न">FAQ</a></li>
+                        <li><a href="terms.html" data-en="Terms & Privacy" data-np="नियम र गोपनीयता">Terms & Privacy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-en="Community" data-np="समुदाय">Community</h4>
+                    <ul class="footer-links">
+                        <li><a href="events.html" data-en="Events" data-np="कार्यक्रम">Events</a></li>
+                        <li><a href="creative.html" data-en="Creative Corner" data-np="रचनात्मक कुना">Creative Corner</a></li>
+                        <li><a href="community.html" data-en="Discussions" data-np="छलफल">Discussions</a></li>
+                        <li><a href="chautari.html" data-en="Chautari" data-np="चौतारी">Chautari</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-np="हामीसँग जोडिनुहोस्">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" title="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 BhetGhat. <span data-en="All rights reserved." data-np="सबै अधिकार सुरक्षित।">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot-widget">
+        <button class="chatbot-toggle" id="chatbot-toggle">
+            <i class="fas fa-comments"></i>
+        </button>
+        <div class="chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <h4 data-en="BhetGhat Assistant" data-np="BhetGhat सहायक">BhetGhat Assistant</h4>
+                <button class="chatbot-close" id="chatbot-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-content">
+                <div class="chatbot-messages" id="chatbot-messages">
+                    <div class="bot-message">
+                        <span data-en="Hello! Need help with chautari groups?" data-np="नमस्कार! चौतारी समूहहरूमा मद्दत चाहिन्छ?">Hello! Need help with chautari groups?</span>
+                    </div>
+                </div>
+                <div class="chatbot-input">
+                    <input type="text" id="chatbot-input" placeholder="Type your message..." data-en-placeholder="Type your message..." data-np-placeholder="आफ्नो सन्देश टाइप गर्नुहोस्...">
+                    <button id="chatbot-send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="chautari.js"></script>
+</body>
+</html>
