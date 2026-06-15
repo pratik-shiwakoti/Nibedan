@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support & Help Center - BhetGhat</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="support.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-LGoAUsZTIMM0yijj4S3q5DBPjkjL7C.png" alt="BhetGhat Logo" id="logo">
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="creative.html" class="nav-link">Creative Corner</a>
+                <a href="community.html" class="nav-link">Community</a>
+                <a href="support.html" class="nav-link active">Support</a>
+            </div>
+            
+            <div class="nav-controls">
+                <button id="theme-toggle" class="control-btn">
+                    <i id="theme-icon" class="fas fa-moon"></i>
+                </button>
+                <button id="lang-toggle" class="control-btn">
+                    <span id="lang-text">EN</span>
+                </button>
+                <button id="mobile-menu-btn" class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Support Header -->
+    <section class="support-header">
+        <div class="container">
+            <h1 data-en="Help & Support Center" data-np="सहायता र समर्थन केन्द्र">Help & Support Center</h1>
+            <p data-en="We're here to help you make the most of your BhetGhat experience" data-np="हामी तपाईंलाई BhetGhat को पूर्ण उपयोग गर्न मद्दत गर्न यहाँ छौं">We're here to help you make the most of your BhetGhat experience</p>
+            
+            <div class="support-search">
+                <div class="search-container">
+                    <input type="text" id="support-search" placeholder="Search for help articles, FAQs..." data-en-placeholder="Search for help articles, FAQs..." data-np-placeholder="सहायता लेखहरू, FAQ खोज्नुहोस्...">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions">
+        <div class="container">
+            <div class="actions-grid">
+                <div class="action-card" onclick="showSection('faq')">
+                    <i class="fas fa-question-circle"></i>
+                    <h3 data-en="FAQ" data-np="बारम्बार सोधिने प्रश्नहरू">FAQ</h3>
+                    <p data-en="Find answers to common questions" data-np="सामान्य प्रश्नहरूको उत्तर पाउनुहोस्">Find answers to common questions</p>
+                </div>
+                
+                <div class="action-card" onclick="showSection('contact')">
+                    <i class="fas fa-envelope"></i>
+                    <h3 data-en="Contact Us" data-np="सम्पर्क गर्नुहोस्">Contact Us</h3>
+                    <p data-en="Get in touch with our support team" data-np="हाम्रो सहायता टोलीसँग सम्पर्क गर्नुहोस्">Get in touch with our support team</p>
+                </div>
+                
+                <div class="action-card" onclick="showSection('ticket')">
+                    <i class="fas fa-ticket-alt"></i>
+                    <h3 data-en="Support Ticket" data-np="सहायता टिकट">Support Ticket</h3>
+                    <p data-en="Report issues or get personalized help" data-np="समस्याहरू रिपोर्ट गर्नुहोस् वा व्यक्तिगत सहायता पाउनुहोस्">Report issues or get personalized help</p>
+                </div>
+                
+                <div class="action-card" onclick="showSection('guides')">
+                    <i class="fas fa-book"></i>
+                    <h3 data-en="User Guides" data-np="प्रयोगकर्ता गाइडहरू">User Guides</h3>
+                    <p data-en="Step-by-step tutorials and guides" data-np="चरणबद्ध ट्यूटोरियल र गाइडहरू">Step-by-step tutorials and guides</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq-section" class="support-section">
+        <div class="container">
+            <h2 data-en="Frequently Asked Questions" data-np="बारम्बार सोधिने प्रश्नहरू">Frequently Asked Questions</h2>
+            
+            <div class="faq-categories">
+                <button class="faq-category-btn active" data-category="general">General</button>
+                <button class="faq-category-btn" data-category="account">Account</button>
+                <button class="faq-category-btn" data-category="events">Events</button>
+                <button class="faq-category-btn" data-category="creative">Creative</button>
+                <button class="faq-category-btn" data-category="technical">Technical</button>
+            </div>
+            
+            <div class="faq-content" id="faq-content">
+                <!-- FAQ items will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-section" class="support-section" style="display: none;">
+        <div class="container">
+            <h2 data-en="Contact Information" data-np="सम्पर्क जानकारी">Contact Information</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Support</h3>
+                    <p>support@bhetghat.com</p>
+                    <span>Response within 24 hours</span>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone Support</h3>
+                    <p>+977-1-4567890</p>
+                    <span>Mon-Fri, 9 AM - 6 PM</span>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Office Address</h3>
+                    <p>Kathmandu, Nepal</p>
+                    <span>Visit by appointment</span>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>Live Chat</h3>
+                    <p>Available 24/7</p>
+                    <span>Click the chat icon</span>
+                </div>
+            </div>
+            
+            <div class="contact-form-container">
+                <h3>Send us a Message</h3>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <select id="contact-subject" name="subject" required>
+                            <option value="">Select a topic</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="technical">Technical Issue</option>
+                            <option value="account">Account Problem</option>
+                            <option value="feature">Feature Request</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" rows="5" required placeholder="Please describe your inquiry in detail..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Ticket Section -->
+    <section id="ticket-section" class="support-section" style="display: none;">
+        <div class="container">
+            <h2 data-en="Create Support Ticket" data-np="सहायता टिकट बनाउनुहोस्">Create Support Ticket</h2>
+            <p>Please provide detailed information about your issue so we can assist you effectively.</p>
+            
+            <form class="ticket-form" id="ticket-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="ticket-name">Full Name</label>
+                        <input type="text" id="ticket-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-email">Email Address</label>
+                        <input type="email" id="ticket-email" name="email" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="ticket-priority">Priority Level</label>
+                        <select id="ticket-priority" name="priority" required>
+                            <option value="">Select priority</option>
+                            <option value="low">Low - General question</option>
+                            <option value="medium">Medium - Feature not working</option>
+                            <option value="high">High - Cannot access account</option>
+                            <option value="urgent">Urgent - Site completely broken</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-category">Category</label>
+                        <select id="ticket-category" name="category" required>
+                            <option value="">Select category</option>
+                            <option value="account">Account & Profile</option>
+                            <option value="events">Events & Workshops</option>
+                            <option value="creative">Creative Corner</option>
+                            <option value="community">Community Features</option>
+                            <option value="technical">Technical Issues</option>
+                            <option value="billing">Billing & Payments</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="ticket-subject">Subject</label>
+                    <input type="text" id="ticket-subject" name="subject" required placeholder="Brief description of the issue">
+                </div>
+                
+                <div class="form-group">
+                    <label for="ticket-description">Detailed Description</label>
+                    <textarea id="ticket-description" name="description" rows="6" required placeholder="Please provide:
+- What you were trying to do
+- What happened instead
+- Any error messages you saw
+- Steps to reproduce the issue
+- Your device/browser information"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="ticket-attachment">Attachments (optional)</label>
+                    <input type="file" id="ticket-attachment" name="attachment" multiple accept="image/*,.pdf,.doc,.docx">
+                    <small>You can attach screenshots, documents, or other relevant files</small>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Submit Ticket</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- User Guides Section -->
+    <section id="guides-section" class="support-section" style="display: none;">
+        <div class="container">
+            <h2 data-en="User Guides & Tutorials" data-np="प्रयोगकर्ता गाइड र ट्यूटोरियलहरू">User Guides & Tutorials</h2>
+            
+            <div class="guides-grid">
+                <div class="guide-card">
+                    <i class="fas fa-user-plus"></i>
+                    <h3>Getting Started</h3>
+                    <p>Learn how to create your account and set up your profile</p>
+                    <a href="#" class="guide-link">Read Guide</a>
+                </div>
+                
+                <div class="guide-card">
+                    <i class="fas fa-calendar-plus"></i>
+                    <h3>Creating Events</h3>
+                    <p>Step-by-step guide to organizing workshops and events</p>
+                    <a href="#" class="guide-link">Read Guide</a>
+                </div>
+                
+                <div class="guide-card">
+                    <i class="fas fa-palette"></i>
+                    <h3>Sharing Creative Work</h3>
+                    <p>How to upload and showcase your art, poetry, and music</p>
+                    <a href="#" class="guide-link">Read Guide</a>
+                </div>
+                
+                <div class="guide-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Community Engagement</h3>
+                    <p>Best practices for participating in discussions</p>
+                    <a href="#" class="guide-link">Read Guide</a>
+                </div>
+                
+                <div class="guide-card">
+                    <i class="fas fa-cog"></i>
+                    <h3>Account Settings</h3>
+                    <p>Manage your privacy, notifications, and preferences</p>
+                    <a href="#" class="guide-link">Read Guide</a>
+                </div>
+                
+                <div class="guide-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobile Usage</h3>
+                    <p>Tips for using BhetGhat on your mobile device</p>
+                    <a href="#" class="guide-link">Read Guide</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-LGoAUsZTIMM0yijj4S3q5DBPjkjL7C.png" alt="BhetGhat Logo" id="footer-logo">
+                    <p data-en="Your Digital Chautari - Connecting Communities" data-np="तपाईंको डिजिटल चौतारी - समुदायहरू जोड्दै">Your Digital Chautari - Connecting Communities</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-np="द्रुत लिङ्कहरू">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="creative.html">Creative Corner</a></li>
+                        <li><a href="community.html">Community</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-en="Support" data-np="सहायता">Support</h4>
+                    <ul>
+                        <li><a href="support.html">Help Center</a></li>
+                        <li><a href="#contact-section">Contact Us</a></li>
+                        <li><a href="#faq-section">FAQ</a></li>
+                        <li><a href="#guides-section">User Guides</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-en="Connect" data-np="जडान गर्नुहोस्">Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 BhetGhat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-toggle" class="chatbot-toggle">
+            <i class="fas fa-comments"></i>
+        </button>
+        
+        <div id="chatbot-window" class="chatbot-window">
+            <div class="chatbot-header">
+                <h4>BhetGhat Support</h4>
+                <button id="chatbot-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div id="chatbot-messages" class="chatbot-messages">
+                <div class="bot-message">
+                    Namaste! I'm here to help you with BhetGhat. How can I assist you today?
+                </div>
+            </div>
+            
+            <div class="chatbot-input-container">
+                <input type="text" id="chatbot-input" placeholder="Type your message...">
+                <button id="chatbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="support.js"></script>
+</body>
+</html>

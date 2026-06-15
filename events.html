@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - BhetGhat</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="events.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-LGoAUsZTIMM0yijj4S3q5DBPjkjL7C.png" alt="BhetGhat Logo" class="logo" id="logo">
+            </div>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span data-en="Home" data-np="गृह">Home</span>
+                </a>
+                <a href="events.html" class="nav-link active">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span data-en="Events" data-np="कार्यक्रम">Events</span>
+                </a>
+                <a href="creative.html" class="nav-link">
+                    <i class="fas fa-palette"></i>
+                    <span data-en="Creative Corner" data-np="रचनात्मक कुना">Creative Corner</span>
+                </a>
+                <a href="community.html" class="nav-link">
+                    <i class="fas fa-users"></i>
+                    <span data-en="Community Hub" data-np="समुदायिक केन्द्र">Community Hub</span>
+                </a>
+                <a href="profile.html" class="nav-link">
+                    <i class="fas fa-user"></i>
+                    <span data-en="Profile" data-np="प्रोफाइल">Profile</span>
+                </a>
+                <a href="support.html" class="nav-link">
+                    <i class="fas fa-info-circle"></i>
+                    <span data-en="About" data-np="बारेमा">About</span>
+                </a>
+                <a href="support.html#contact-section" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span data-en="Contact" data-np="सम्पर्क">Contact</span>
+                </a>
+                <a href="support.html#faq-section" class="nav-link">
+                    <i class="fas fa-question-circle"></i>
+                    <span data-en="FAQ" data-np="प्रश्न">FAQ</span>
+                </a>
+            </nav>
+
+            <div class="nav-controls">
+                <button class="control-btn" id="lang-toggle" title="Language Toggle">
+                    <span id="lang-text">EN</span>
+                </button>
+                <button class="control-btn" id="theme-toggle" title="Dark/Light Mode">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Events Hero Section -->
+    <section class="events-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-en="Discover Amazing Events" data-np="अद्भुत कार्यक्रमहरू पत्ता लगाउनुहोस्">Discover Amazing Events</h1>
+                <p data-en="Join workshops, seminars, and community gatherings that inspire learning and creativity" data-np="कार्यशाला, सेमिनार, र सामुदायिक भेलाहरूमा सामेल हुनुहोस् जसले सिकाइ र रचनात्मकतालाई प्रेरणा दिन्छ">
+                    Join workshops, seminars, and community gatherings that inspire learning and creativity
+                </p>
+                <button class="btn btn-primary" id="create-event-btn">
+                    <i class="fas fa-plus"></i>
+                    <span data-en="Create Event" data-np="कार्यक्रम सिर्जना गर्नुहोस्">Create Event</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Filters -->
+    <section class="events-filters">
+        <div class="container">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label data-en="Category:" data-np="श्रेणी:">Category:</label>
+                    <select id="category-filter">
+                        <option value="all" data-en="All Categories" data-np="सबै श्रेणी">All Categories</option>
+                        <option value="workshop" data-en="Workshop" data-np="कार्यशाला">Workshop</option>
+                        <option value="seminar" data-en="Seminar" data-np="सेमिनार">Seminar</option>
+                        <option value="webinar" data-en="Webinar" data-np="वेबिनार">Webinar</option>
+                        <option value="cultural" data-en="Cultural" data-np="सांस्कृतिक">Cultural</option>
+                        <option value="tech" data-en="Technology" data-np="प्रविधि">Technology</option>
+                        <option value="creative" data-en="Creative" data-np="रचनात्मक">Creative</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label data-en="Date:" data-np="मिति:">Date:</label>
+                    <select id="date-filter">
+                        <option value="all" data-en="All Dates" data-np="सबै मिति">All Dates</option>
+                        <option value="today" data-en="Today" data-np="आज">Today</option>
+                        <option value="tomorrow" data-en="Tomorrow" data-np="भोलि">Tomorrow</option>
+                        <option value="this-week" data-en="This Week" data-np="यो हप्ता">This Week</option>
+                        <option value="next-week" data-en="Next Week" data-np="अर्को हप्ता">Next Week</option>
+                        <option value="this-month" data-en="This Month" data-np="यो महिना">This Month</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label data-en="Location:" data-np="स्थान:">Location:</label>
+                    <select id="location-filter">
+                        <option value="all" data-en="All Locations" data-np="सबै स्थान">All Locations</option>
+                        <option value="online" data-en="Online" data-np="अनलाइन">Online</option>
+                        <option value="kathmandu" data-en="Kathmandu" data-np="काठमाडौं">Kathmandu</option>
+                        <option value="pokhara" data-en="Pokhara" data-np="पोखरा">Pokhara</option>
+                        <option value="chitwan" data-en="Chitwan" data-np="चितवन">Chitwan</option>
+                        <option value="other" data-en="Other" data-np="अन्य">Other</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-secondary" id="clear-filters">
+                    <i class="fas fa-times"></i>
+                    <span data-en="Clear Filters" data-np="फिल्टर हटाउनुहोस्">Clear Filters</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="events-section">
+        <div class="container">
+            <div class="events-grid" id="events-grid">
+                <!-- Events will be dynamically loaded here -->
+            </div>
+            
+            <div class="load-more-container">
+                <button class="btn btn-secondary" id="load-more-btn">
+                    <span data-en="Load More Events" data-np="थप कार्यक्रमहरू लोड गर्नुहोस्">Load More Events</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Event Modal -->
+    <div class="modal-overlay" id="create-event-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 data-en="Create New Event" data-np="नयाँ कार्यक्रम सिर्जना गर्नुहोस्">Create New Event</h2>
+                <button class="modal-close" id="close-create-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <form class="event-form" id="event-form">
+                <div class="form-group">
+                    <label for="event-title" data-en="Event Title*" data-np="कार्यक्रम शीर्षक*">Event Title*</label>
+                    <input type="text" id="event-title" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="event-category" data-en="Category*" data-np="श्रेणी*">Category*</label>
+                        <select id="event-category" required>
+                            <option value="" data-en="Select Category" data-np="श्रेणी छान्नुहोस्">Select Category</option>
+                            <option value="workshop" data-en="Workshop" data-np="कार्यशाला">Workshop</option>
+                            <option value="seminar" data-en="Seminar" data-np="सेमिनार">Seminar</option>
+                            <option value="webinar" data-en="Webinar" data-np="वेबिनार">Webinar</option>
+                            <option value="cultural" data-en="Cultural" data-np="सांस्कृतिक">Cultural</option>
+                            <option value="tech" data-en="Technology" data-np="प्रविधि">Technology</option>
+                            <option value="creative" data-en="Creative" data-np="रचनात्मक">Creative</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-type" data-en="Event Type*" data-np="कार्यक्रम प्रकार*">Event Type*</label>
+                        <select id="event-type" required>
+                            <option value="" data-en="Select Type" data-np="प्रकार छान्नुहोस्">Select Type</option>
+                            <option value="online" data-en="Online" data-np="अनलाइन">Online</option>
+                            <option value="offline" data-en="In-Person" data-np="व्यक्तिगत">In-Person</option>
+                            <option value="hybrid" data-en="Hybrid" data-np="हाइब्रिड">Hybrid</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="event-date" data-en="Date*" data-np="मिति*">Date*</label>
+                        <input type="date" id="event-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-time" data-en="Time*" data-np="समय*">Time*</label>
+                        <input type="time" id="event-time" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="event-location" data-en="Location/Link*" data-np="स्थान/लिङ्क*">Location/Link*</label>
+                    <input type="text" id="event-location" placeholder="Enter venue address or online meeting link" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="event-description" data-en="Description*" data-np="विवरण*">Description*</label>
+                    <textarea id="event-description" rows="4" placeholder="Describe your event..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="event-image" data-en="Event Poster/Image" data-np="कार्यक्रम पोस्टर/छवि">Event Poster/Image</label>
+                    <input type="file" id="event-image" accept="image/*">
+                    <small data-en="Upload an image to make your event more attractive" data-np="आफ्नो कार्यक्रमलाई अझ आकर्षक बनाउन छवि अपलोड गर्नुहोस्">Upload an image to make your event more attractive</small>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-event">
+                        <span data-en="Cancel" data-np="रद्द गर्नुहोस्">Cancel</span>
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        <span data-en="Create Event" data-np="कार्यक्रम सिर्जना गर्नुहोस्">Create Event</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Event Details Modal -->
+    <div class="modal-overlay" id="event-details-modal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h2 id="modal-event-title">Event Title</h2>
+                <button class="modal-close" id="close-details-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="event-details-content" id="event-details-content">
+                <!-- Event details will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-LGoAUsZTIMM0yijj4S3q5DBPjkjL7C.png" alt="BhetGhat Logo" class="footer-logo" id="footer-logo">
+                        <p data-en="Your Digital Chautari - Connecting communities through culture, creativity, and conversation." data-np="तपाईंको डिजिटल चौतारी - संस्कृति, रचनात्मकता, र कुराकानी मार्फत समुदायहरू जोड्दै।">
+                            Your Digital Chautari - Connecting communities through culture, creativity, and conversation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-np="द्रुत लिङ्कहरू">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="support.html" data-en="About Us" data-np="हाम्रो बारेमा">About Us</a></li>
+                        <li><a href="support.html#contact-section" data-en="Contact" data-np="सम्पर्क">Contact</a></li>
+                        <li><a href="support.html#faq-section" data-en="FAQ" data-np="प्रश्न">FAQ</a></li>
+                        <li><a href="support.html" data-en="Terms & Privacy" data-np="नियम र गोपनीयता">Terms & Privacy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-en="Community" data-np="समुदाय">Community</h4>
+                    <ul class="footer-links">
+                        <li><a href="events.html" data-en="Events" data-np="कार्यक्रम">Events</a></li>
+                        <li><a href="creative.html" data-en="Creative Corner" data-np="रचनात्मक कुना">Creative Corner</a></li>
+                        <li><a href="community.html" data-en="Discussions" data-np="छलफल">Discussions</a></li>
+                        <li><a href="support.html#contact-section" data-en="Feedback" data-np="प्रतिक्रिया">Feedback</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-np="हामीसँग जोडिनुहोस्">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" title="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 BhetGhat. <span data-en="All rights reserved." data-np="सबै अधिकार सुरक्षित।">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot-widget">
+        <button class="chatbot-toggle" id="chatbot-toggle">
+            <i class="fas fa-comments"></i>
+        </button>
+        <div class="chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <h4 data-en="BhetGhat Assistant" data-np="BhetGhat सहायक">BhetGhat Assistant</h4>
+                <button class="chatbot-close" id="chatbot-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-content">
+                <div class="chatbot-messages" id="chatbot-messages">
+                    <div class="bot-message">
+                        <span data-en="Hello! How can I help you with events today?" data-np="नमस्कार! आज म तपाईंलाई कार्यक्रमहरूको बारेमा कसरी मद्दत गर्न सक्छु?">Hello! How can I help you with events today?</span>
+                    </div>
+                </div>
+                <div class="chatbot-input">
+                    <input type="text" id="chatbot-input" placeholder="Type your message..." data-en-placeholder="Type your message..." data-np-placeholder="आफ्नो सन्देश टाइप गर्नुहोस्...">
+                    <button id="chatbot-send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="events.js"></script>
+</body>
+</html>

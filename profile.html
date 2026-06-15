@@ -1,57 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Nibedan | Profile</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - BhetGhat</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-  <!-- Navbar -->
-  <nav class="navbar">
-    <div class="logo">
-      <img src="assets/logo.png" alt="Nibedan Logo">
-      <span class="site-name">Nibedan</span>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-LGoAUsZTIMM0yijj4S3q5DBPjkjL7C.png" alt="BhetGhat Logo">
+                <span>BhetGhat</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="creative.html">Creative Corner</a>
+                <a href="community.html">Community</a>
+                <a href="profile.html" class="active">Profile</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="langToggle">EN</button>
+                <div class="user-menu">
+                    <img src="diverse-user-avatars.png" alt="User" class="user-avatar">
+                    <div class="dropdown-menu">
+                        <a href="profile.html">Profile</a>
+                        <a href="settings.html">Settings</a>
+                        <a href="#" onclick="logout()">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="profile-main">
+        <div class="profile-container">
+            <div class="profile-header">
+                <div class="profile-cover">
+                    <img src="mountain-sunrise-golden-hour-photography-nepal-him.png" alt="Profile Cover" class="cover-image">
+                    <button class="edit-cover-btn" onclick="editCover()">
+                        <i class="fas fa-camera"></i>
+                    </button>
+                </div>
+                
+                <div class="profile-info">
+                    <div class="profile-avatar-section">
+                        <img src="diverse-user-avatars.png" alt="Profile Picture" class="profile-avatar">
+                        <button class="edit-avatar-btn" onclick="editAvatar()">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="profile-details">
+                        <h1 class="profile-name">Rajesh Sharma</h1>
+                        <p class="profile-username">@rajesh_sharma</p>
+                        <p class="profile-bio">Photography enthusiast | Tech lover | Mountain explorer | Sharing moments from beautiful Nepal 📸🏔️</p>
+                        
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <span class="stat-number">127</span>
+                                <span class="stat-label">Posts</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">1.2K</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">856</span>
+                                <span class="stat-label">Following</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">23</span>
+                                <span class="stat-label">Events</span>
+                            </div>
+                        </div>
+                        
+                        <div class="profile-actions">
+                            <button class="btn primary" onclick="editProfile()">Edit Profile</button>
+                            <button class="btn secondary" onclick="shareProfile()">Share Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="profile-content">
+                <div class="profile-tabs">
+                    <button class="tab-btn active" onclick="showTab('posts')">Posts</button>
+                    <button class="tab-btn" onclick="showTab('creative')">Creative Works</button>
+                    <button class="tab-btn" onclick="showTab('events')">Events</button>
+                    <button class="tab-btn" onclick="showTab('about')">About</button>
+                </div>
+                
+                <div class="tab-content" id="posts-tab">
+                    <div class="posts-grid" id="userPosts">
+                        <!-- Posts will be loaded here -->
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="creative-tab" style="display: none;">
+                    <div class="creative-grid" id="userCreative">
+                        <!-- Creative works will be loaded here -->
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="events-tab" style="display: none;">
+                    <div class="events-list" id="userEvents">
+                        <!-- Events will be loaded here -->
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="about-tab" style="display: none;">
+                    <div class="about-section">
+                        <div class="about-card">
+                            <h3>About</h3>
+                            <p>Passionate photographer and technology enthusiast from Kathmandu. I love exploring the beautiful landscapes of Nepal and sharing my experiences with the community. Always excited to connect with fellow adventurers and creative minds!</p>
+                        </div>
+                        
+                        <div class="about-card">
+                            <h3>Interests</h3>
+                            <div class="interests-tags">
+                                <span class="interest-tag">Photography</span>
+                                <span class="interest-tag">Hiking</span>
+                                <span class="interest-tag">Technology</span>
+                                <span class="interest-tag">Travel</span>
+                                <span class="interest-tag">Music</span>
+                                <span class="interest-tag">Art</span>
+                            </div>
+                        </div>
+                        
+                        <div class="about-card">
+                            <h3>Contact Information</h3>
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>rajesh.sharma@email.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Kathmandu, Nepal</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Joined March 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal" id="editProfileModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Edit Profile</h2>
+                <button class="close-modal" onclick="closeEditProfile()">&times;</button>
+            </div>
+            <form class="edit-profile-form" id="editProfileForm">
+                <div class="form-group">
+                    <label for="editFirstName">First Name</label>
+                    <input type="text" id="editFirstName" name="firstName" value="Rajesh">
+                </div>
+                
+                <div class="form-group">
+                    <label for="editLastName">Last Name</label>
+                    <input type="text" id="editLastName" name="lastName" value="Sharma">
+                </div>
+                
+                <div class="form-group">
+                    <label for="editUsername">Username</label>
+                    <input type="text" id="editUsername" name="username" value="rajesh_sharma">
+                </div>
+                
+                <div class="form-group">
+                    <label for="editBio">Bio</label>
+                    <textarea id="editBio" name="bio" rows="3">Photography enthusiast | Tech lover | Mountain explorer | Sharing moments from beautiful Nepal 📸🏔️</textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="editLocation">Location</label>
+                    <input type="text" id="editLocation" name="location" value="Kathmandu, Nepal">
+                </div>
+                
+                <div class="form-group">
+                    <label for="editInterests">Interests (comma separated)</label>
+                    <input type="text" id="editInterests" name="interests" value="Photography, Hiking, Technology, Travel, Music, Art">
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" class="btn secondary" onclick="closeEditProfile()">Cancel</button>
+                    <button type="submit" class="btn primary">Save Changes</button>
+                </div>
+            </form>
+        </div>
     </div>
-    <ul class="nav-links">
-      <li><a href="index.html" class="nav-item">Home</a></li>
-      <li><a href="about.html" class="nav-item">About</a></li>
-      <li><a href="contact.html" class="nav-item">Contact</a></li>
-      <li><a href="profile.html" class="nav-item"><i class="fas fa-user"></i> Profile</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button id="theme-toggle"><i class="fas fa-moon"></i></button>
-      <button id="lang-toggle">ने / En</button>
-    </div>
-  </nav>
 
-  <!-- Profile Section -->
-  <section class="profile-section">
-    <h1 id="profile-title">Login / Sign Up</h1>
-
-    <form class="profile-form">
-      <label for="username">Username:</label>
-      <input type="text" id="username" placeholder="Enter your username" required>
-
-      <label for="email">Email:</label>
-      <input type="email" id="email" placeholder="Enter your email" required>
-
-      <label for="password">Password:</label>
-      <input type="password" id="password" placeholder="Enter your password" required>
-
-      <button type="submit">Login / Sign Up</button>
-    </form>
-  </section>
-<!-- Chatbot Widget -->
-<div id="chatbot">
-  <div id="chatbot-header">Chat with Nibedan <span id="chatbot-toggle">_</span></div>
-  <div id="chatbot-body">
-    <div id="chatbot-messages"></div>
-    <input type="text" id="chatbot-input" placeholder="Type your question...">
-    <button id="chatbot-send">Send</button>
-  </div>
-</div>
-
-  <script src="main.js"></script>
+    <script src="main.js"></script>
+    <script src="profile.js"></script>
 </body>
 </html>
